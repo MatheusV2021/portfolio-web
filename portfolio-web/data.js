@@ -1,7 +1,7 @@
 export const mockData = {
   name: "Matheus Vinnycius",
   role: "Desenvolvedor Front-end",
-  githubUser: "MatheusV2021", // ALTERE PARA O SEU NOME DE USUÁRIO DO GITHUB
+  githubUser: "MatheusV2021",
   
   about: {
     description: "Desenvolvedor apaixonado por criar interfaces de usuário intuitivas e de alto desempenho. Especializado em React e ecossistema Next.js, com experiência em arquiteturas escaláveis e design responsivo.",
